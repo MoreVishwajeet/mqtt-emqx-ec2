@@ -1,13 +1,18 @@
-# EMQX MQTT Broker Deployment
+# MQTT Broker Deployment using EMQX (AWS EC2 + Docker)
 
-Deployed EMQX on AWS EC2 using Docker.
-
-Features:
-- MQTT broker (EMQX)
+## Features
+- EMQX MQTT broker
 - Authentication (bcrypt)
 - ACL authorization
 - Webhook integration
 - Prometheus monitoring
 
-Run:
+## Tech Stack
+- AWS EC2
+- Docker
+- EMQX
+- MQTT
+- Prometheus
+
+## Run
 docker-compose -f docker-compose.mqtt.yml up -d
