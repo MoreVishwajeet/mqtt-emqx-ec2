@@ -1,0 +1,20 @@
+version: '3'
+
+services:
+  emqx:
+    image: emqx/emqx:latest
+    container_name: emqx
+    restart: always
+
+    ports:
+      - "1883:1883"
+      - "8883:8883"
+      - "8084:8084"
+      - "18083:18083"
+
+    volumes:
+      - ./certs:/opt/emqx/etc/certs
+
+    environment:
+      - EMQX_NAME=emqx
+      - EMQX_HOST=127.0.0.1
